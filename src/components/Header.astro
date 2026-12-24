@@ -109,11 +109,11 @@ import "../fonts/CMUTTO.css";
     }
 
     @media (prefers-color-scheme: light) {
-        ul.nav, .nav a {
+        body.light ul.nav, body.light .nav a, body:not(.dark) .nav a {
             color: #5c327c;
         }
 
-        @media (min-width: 600px) {
+        @media (min-width: 1000px) {
             header {
                 border-right: #5c327c solid 1px;
             }
