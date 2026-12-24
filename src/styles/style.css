@@ -3,7 +3,7 @@
 
 body {
     font-family: 'Rubik', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: #10021b;
+    background-color: #10021b;
     background-image: url('/assets/crime.svg');
     background-size: 100vw 100vw;
     background-repeat: no-repeat;
