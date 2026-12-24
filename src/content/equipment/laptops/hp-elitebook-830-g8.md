@@ -103,7 +103,7 @@ I went ahead and installed ModemManager version 1.25 from the Arch User Reposito
 
 But I wasn't going to give up this easy now, so I went in the config and enabled DBus. To my absolute amazement and surprise (I literally jumped out of my chair in disbelief) it showed an active connection in GNOME Control Center!!!! I'm flabbergasted even writing this a few hours later, and I'm using the modem connection right now.
 
-One caveat of this DBus integration is the fact you can't really get IPv6, which is what led me down this path in the first place. But I had to pick my poison and ultimately wanted to see the signal strength and "Cellular" in my settings and have its power properly managed rather than IPv6 which makes my Internet barely faster yet I still don't have it at home so it's a bummer.
+One caveat of this DBus integration is the fact you can't really get IPv6, which is what led me down this path in the first place. But I had to pick my poison and ultimately wanted to see the signal strength and "Cellular" in my settings and have its power properly managed rather than IPv6 which makes my Internet barely faster ~~yet I still don't have it at home so it's a bummer.~~
 
 Hope this might help somebody someday, if anyone's here for the code I used, it's up on [MARMAK's Git instance](https://git.marmak.net.pl/Kierownik223/xmm7360-pci).
 

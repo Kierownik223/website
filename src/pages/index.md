@@ -68,5 +68,7 @@ From most to least I also enjoy spending my time on:
 - The first programs I published were just followed, rebranded YouTube tutorials
 - I started programming when I was 9 years old
 - Most of [the stuff I use](equipment) is chosen because I'm used to it or I like it
+- This website is accessible over IPv6
+- This website is accessoble over [TOR](http://kierownb6okpytlu7ezvatlswunlgowhc2uyl2qvoyb7nywdlycpt6ad.onion/)
 
 **Interested?** Go check out [the equipment page](equipment) to see the stuff I mess around with, or for any questions, feel free to [contact](contact) me!

@@ -2,7 +2,7 @@
 priority: 1
 title: "HP ProBook 650 G5"
 category: "Laptops"
-description: "Hackintosh PC, macOS Sequoia"
+description: "Hackintosh PC, macOS Sequoia, Windows 10 1809"
 hostname: "Proboszcz"
 meaningful: true
 ---
@@ -21,7 +21,6 @@ Installed macOS Sequoia on it with my own OpenCore EFI made following the [OpenC
     - Slot 1: Empty
 - Mass storage:
     - Boot drive: Lexar NM520 512GB NVMe SSD
-    - Testing drive: WD Green 120GB SATA SSD
 - Graphics card: Intel UHD Graphics 630 (Integrated)
 - Display: 1920x1080 IPS LCD 15" 60Hz
 - OS: macOS Sequoia 15
@@ -34,4 +33,3 @@ Installed macOS Sequoia on it with my own OpenCore EFI made following the [OpenC
 
 - Web development
 - Testing
-- PPPoE testing for [CiscoSzpont](../networking/cisco-897va)
