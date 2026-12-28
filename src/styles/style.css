@@ -8,15 +8,9 @@ body {
     color-scheme: dark;
 }
 
-body.light {
-    background-color: #fff;
-    color: #000;
-    color-scheme: light;
-}
-
 .main {
     width: 90vw;
-    margin: 10px auto;
+    margin: 0 auto 10px auto;
     box-sizing: border-box;
     border-top: #6750A4 solid 1px;
 }
@@ -120,10 +114,6 @@ pre.astro-code {
     a:hover {
         color: #fff;
         background-color: #000;
-    }
-
-    .main  {
-        border-top: #6750A4 solid 1px;
     }
 }
 
