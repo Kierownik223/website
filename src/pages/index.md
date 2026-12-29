@@ -73,5 +73,5 @@ From most to least I also enjoy spending my time on:
 
 **Interested?** Go check out [the equipment page](equipment) to see the stuff I mess around with, or for any questions, feel free to [contact](contact) me!
 
-[![](/assets/buttons/ipv6.gif)](http://v6.kier.ovh)
+![](/assets/buttons/ipv6.gif)
 [![](/assets/buttons/tor.gif)](http://kierownb6okpytlu7ezvatlswunlgowhc2uyl2qvoyb7nywdlycpt6ad.onion/)
