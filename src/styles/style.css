@@ -40,9 +40,9 @@ a:hover {
 }
 
 p img {
-    float: inline-end;
+    float: right;
     max-width: 35%;
-    padding-inline-start: 10px;
+    padding-left: 10px;
 }
 
 .buttons img {
