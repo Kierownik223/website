@@ -35,7 +35,7 @@ import "../fonts/CMUTTO.css";
         }
     })();
 
-    if (colorScheme != null) {
+    if (colorScheme && typeof colorScheme.addEventListener !== 'undefined') {
         colorScheme.addEventListener('change', function(event) {
             if (!compatible || !localStorage.getItem('theme')) {
                 if (event.matches) {
@@ -48,7 +48,7 @@ import "../fonts/CMUTTO.css";
     }
 
     if (compatible) {
-        toggleButton.addEventListener('click', function() {
+        toggleButton.onclick = function() {
             if (document.body.classList.contains('light')) {
                 if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
                     localStorage.removeItem('theme');
@@ -64,7 +64,7 @@ import "../fonts/CMUTTO.css";
                 }
                 document.body.className = 'light';
             }
-        });
+        };
     }
 </script>
 
