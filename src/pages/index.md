@@ -71,8 +71,7 @@ From most to least I also enjoy spending my time on:
 - This website is accessible over IPv6 `(v6 kier.ovh -> [2a01:111f:4514::7573:6982])` there's supposed to be a dot there, thank your closest AI **ass**istant
 - This website is accessible over [TOR](http://kierownb6okpytlu7ezvatlswunlgowhc2uyl2qvoyb7nywdlycpt6ad.onion/)
 
+**Interested?** Go check out [the equipment page](equipment) to see the stuff I mess around with, or for any questions, feel free to [contact](contact) me!
 
 [![](/assets/buttons/ipv6.gif)](http://v6.kier.ovh)
 [![](/assets/buttons/tor.gif)](http://kierownb6okpytlu7ezvatlswunlgowhc2uyl2qvoyb7nywdlycpt6ad.onion/)
-
-**Interested?** Go check out [the equipment page](equipment) to see the stuff I mess around with, or for any questions, feel free to [contact](contact) me!
