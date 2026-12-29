@@ -100,21 +100,19 @@ pre.astro-code {
     padding: 5px;
 }
 
-@media (prefers-color-scheme: light) {
-    body {
-        color-scheme: light;
-        background-color: #fff;
-        color: #000;
-    }
+body.light {
+    color-scheme: light;
+    background-color: #fff;
+    color: #000;
+}
 
-    a {
-        color: #000;
-    }
-    
-    a:hover {
-        color: #fff;
-        background-color: #000;
-    }
+body.light a {
+    color: #000;
+}
+
+body.light a:hover {
+    color: #fff;
+    background-color: #000;
 }
 
 @media (min-width: 1000px) {

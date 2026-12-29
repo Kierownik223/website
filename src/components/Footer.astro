@@ -4,52 +4,69 @@ const year = new Date().getFullYear()
 import "../fonts/CMUTTO.css";
 ---
 
-<!-- <script is:inline>
+<script is:inline>
     var toggleButton = document.getElementById('themelink');
-    var bodyElement = document.body;
-    var storageAvailable = false;
+    var compatible = false;
+
+    var colorScheme = null;
+
+    if (typeof window.matchMedia !== 'undefined') {
+        colorScheme = window.matchMedia('(prefers-color-scheme: light)');
+    }
 
     (function() {
         try {
-            storageAvailable = !!window.localStorage;
+            compatible = !!window.localStorage;
         } catch (e) {
-            storageAvailable = false;
+            compatible = false;
         }
 
-        if (!storageAvailable) {
+        if (!compatible) {
             toggleButton.parentElement.style.display = 'none';
             return;
         }
-        var theme = localStorage.getItem('theme');
-        if (theme === 'dark') {
-            bodyElement.className = 'dark';
-        } else if (theme === 'light') {
-            bodyElement.className = 'light';
+
+        var savedTheme = compatible ? localStorage.getItem('theme') : null;
+
+        if (savedTheme === 'light' || (!savedTheme && colorScheme && colorScheme.matches)) {
+            document.body.className = 'light';
+        } else {
+            document.body.className = '';
         }
     })();
 
-    if (storageAvailable) {
-        toggleButton.addEventListener('click', function() {
-            if (bodyElement.classList.contains('dark')) {
-                bodyElement.className = 'light';
-                localStorage.setItem('theme', 'light');
-            } else if (bodyElement.classList.contains('light')) {
-                bodyElement.className = 'dark';
-                localStorage.setItem('theme', 'dark');
-            } else {
-                var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-                
-                if (prefersDark) {
-                    bodyElement.className = 'light';
-                    localStorage.setItem('theme', 'light');
+    if (colorScheme != null) {
+        colorScheme.addEventListener('change', function(event) {
+            if (!compatible || !localStorage.getItem('theme')) {
+                if (event.matches) {
+                    document.body.className = 'light'
                 } else {
-                    bodyElement.className = 'dark';
-                    localStorage.setItem('theme', 'dark');
+                    document.body.className = '';
                 }
             }
         });
     }
-</script> -->
+
+    if (compatible) {
+        toggleButton.addEventListener('click', function() {
+            if (document.body.classList.contains('light')) {
+                if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                    localStorage.removeItem('theme');
+                } else {
+                    localStorage.setItem('theme', 'dark');
+                }
+                document.body.className = '';
+            } else {
+                if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+                    localStorage.removeItem('theme');
+                } else {
+                    localStorage.setItem('theme', 'light');
+                }
+                document.body.className = 'light';
+            }
+        });
+    }
+</script>
 
 <div class="footer">
     Kierownik223 - {year}. <a href="https://git.marmak.net.pl/Kierownik223/website">All sources</a> GPLv3. Photos under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> <small><a href="/firmax">FirmaX</a></small>
