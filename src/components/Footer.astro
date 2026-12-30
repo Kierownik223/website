@@ -49,15 +49,15 @@ import "../fonts/CMUTTO.css";
 
     if (compatible) {
         toggleButton.onclick = function() {
-            if (document.body.classList.contains('light')) {
-                if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            if (document.body.className == 'light') {
+                if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
                     localStorage.removeItem('theme');
                 } else {
                     localStorage.setItem('theme', 'dark');
                 }
                 document.body.className = '';
             } else {
-                if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+                if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
                     localStorage.removeItem('theme');
                 } else {
                     localStorage.setItem('theme', 'light');
